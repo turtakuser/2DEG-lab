@@ -64,3 +64,56 @@ Using the results from part 5c, the electron density (carrier density) is plotte
 
 ### 6a
 
+Using the same files as part 5b (in magnetic fields of plus or minus 1.2 or 1.5 Tesla) (once unscaled and once rescaled), the symmetrized Rxx is plotted against the gate voltage. Then, the minimums are found and given a corresponding filling factor. Using the filling factor, the electron density is calculated and through a linear fit, the minimum frequency is extracted and is used to calculate the gate capacitance.
+
+### 6b
+
+All the different calculations of the gate capacitance are compared.
+
+## Part 7
+
+### 7a
+
+For the files in the "magnetic (with fixed gate)" folder (once unscaled and once rescaled), each plateau gives a density for the electrons, the mean and std are calculated. This is compared to the result from parts 2b and 4c and to the electron density from part 6b at the given gate voltage.
+
+### 7b
+
+Every Rxy-based quantity, computed with the raw readings and with the rescaled readings, is compared to a measurement of the same quantity that does not use Rxy.
+
+### 7c
+
+The unscaled measurements are compared to the rescaled measurements in both the deviation from the Rxy-independent reference and Gate-sweep SdH minima. Both of these tests have known values and are compared to those values.
+
+## Part 8
+
+### 8a
+
+The transport mobility and transport time are calculated.
+
+### 8b
+
+The SdH oscillations are plotted as a function of 1/B with a log scale in the y-axis. Then, the code fits the data linearly to find the dingle time.
+
+## Part 9
+
+### 9a
+
+The temperature dependency on the size of the magnetic field is plotted, for the same files as in part 5a.
+
+### 9b
+
+During the cooldown from the higher temperature to the lower one (the "Rt-IV-16_47_30 …wrongtemp" file), as a function of time, the temperature, its derivative and the Rxx noise are plotted. And, the lambda point of transition is calculated.
+
+### 9c
+
+A failed attempt to extract the exponent α.
+
+## Part 10
+
+### 10a
+
+Resistance vs temperature during the cool-down (from room temperature, in the "resist-temp" folder) is plotted. And, the peak is calculated using a parabolic fit. In addition, 2 fits are made for the competing mechanisms.
+
+### 10b
+
+The Fermi energy and the effective mass are calculated.
