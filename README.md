@@ -54,3 +54,13 @@ For the same files as in part 5a, using Rxy in the low magnetic field range (|B|
 
 ### 5c
 
+Using the same files as part 5b, the data has been rearranged such that the magnetic field is now swept along constant values of the gate voltage. Then, using the derivative of Rxy with respect to the magnetic field (in the same range as part 5b), the electron density was calculated again as a function of the gate voltage (once unscaled and once rescaled).
+
+### 5d
+
+Using the results from part 5c, the electron density (carrier density) is plotted as a function of the gate voltage and then fitted linearly (once unscaled and once rescaled). Using the resulting slopes, the gate capacitance is calculated.
+
+## Part 6
+
+### 6a
+
