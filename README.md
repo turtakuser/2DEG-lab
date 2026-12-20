@@ -2,6 +2,8 @@
 
 This repository contains both the data collected and the code used for the 2DEG experiment for lab C. This experiment deals with the Quantum Hall Effect (QHE) and Shubnikov de Haas oscillations (SdH) in a 2D electron gas (2DEG) formed in the interface between 2 materials. Various quantities we're left constant while others were changed, the code takes the data provided and plots all the necessary graphs, and calculates various sizes (such as the electron density, the effective mass and so on) using fits and minima finding etc. (while remembering to keep track of any errors).
 
+*Disclaimer* : The code provided has been AI assisted and heavily human reviewed.
+
 ## Part 0
 
 Extract the data from the data folder.
