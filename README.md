@@ -1,2 +1,2 @@
-# 2DEG-lab
-The repository for the Transport Properties of Two-Dimensional Electron Gas for lab c. By Erel Gabay and Noam Fleissig. Containing both code and data.
+# Transport Properties of Two-Dimensional Electron Gas
+This repository contains both the data collected (only the used data) and the code used for the 2DEG experiment for lab C. This experiment deals with the Quantum Hall Effect and Shubnikov de Haas oscillations in a 2D electron gas (2DEG) formed in the interface between 2 materials. Various quantities we're left constant while others were changed, the code plots all the graphs, 
